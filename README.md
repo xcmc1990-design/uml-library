@@ -7,7 +7,7 @@
 | **Университет** | Воронежский государственный университет, факультет компьютерных наук |
 | **Преподаватель** | Е. М. Михайлов |
 | **Выполнил** | Абдирахман Абдифатах Мохамед, 3 курс, группа 10.1 |
-| **Работы** | Аттестация № 1: Use Case и Class<br>Аттестация № 2: Sequence, Communication, Activity и State Chart |
+| **Работы** | Аттестация № 1: Use Case и Class<br>Аттестация № 2: Sequence, Communication, Activity и State Chart<br>Аттестация № 3: Component и Deployment |
 
 ## О проекте
 
@@ -34,6 +34,15 @@
 
 Весь отчёт одним файлом: [report.pdf](attestation-2/report.pdf)
 
+### Аттестация № 3
+
+| № | Раздел | Что внутри |
+|:-:|---|---|
+| 1 | [Диаграмма компонентов](attestation-3/docs/01-component.md) | Компоненты, интерфейсы, распределение классов, таблицы |
+| 2 | [Диаграмма развёртывания](attestation-3/docs/02-deployment.md) | Узлы, протоколы, размещение компонентов |
+
+Весь отчёт одним файлом: [report.pdf](attestation-3/report.pdf)
+
 ## Диаграмма вариантов использования
 
 ![Диаграмма вариантов использования](attestation-1/diagrams/use-case.png)
@@ -58,6 +67,14 @@
 
 ![Диаграмма состояний](attestation-2/diagrams/state-copy.png)
 
+## Диаграмма компонентов
+
+![Диаграмма компонентов](attestation-3/diagrams/component.png)
+
+## Диаграмма развёртывания
+
+![Диаграмма развёртывания](attestation-3/diagrams/deployment.png)
+
 ## Структура репозитория
 
 ```text
@@ -67,7 +84,11 @@ uml-library/
 │   ├── report.pdf        отчёт для сдачи
 │   ├── docs/             текстовое описание
 │   └── diagrams/         диаграммы в форматах SVG и PNG
-└── attestation-2/        Sequence, Communication, Activity, State Chart
+├── attestation-2/        Sequence, Communication, Activity, State Chart
+│   ├── report.pdf
+│   ├── docs/
+│   └── diagrams/
+└── attestation-3/        Component, Deployment
     ├── report.pdf
     ├── docs/
     └── diagrams/
