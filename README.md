@@ -7,13 +7,15 @@
 | **Университет** | Воронежский государственный университет, факультет компьютерных наук |
 | **Преподаватель** | Е. М. Михайлов |
 | **Выполнил** | Абдирахман Абдифатах Мохамед, 3 курс, группа 10.1 |
-| **Работа** | Аттестация № 1: диаграммы Use Case и Class |
+| **Работы** | Аттестация № 1: Use Case и Class<br>Аттестация № 2: Sequence, Communication, Activity и State Chart |
 
 ## О проекте
 
 Библиотека ведёт учёт книг и читателей на бумажных формулярах. Проектируемая система заменяет их единой базой: читатель сам ищет и бронирует книги, библиотекарь оформляет выдачу и возврат, администратор получает отчёты.
 
 ## Содержание
+
+### Аттестация № 1
 
 | № | Раздел | Что внутри |
 |:-:|---|---|
@@ -23,6 +25,15 @@
 
 Весь отчёт одним файлом: [report.pdf](attestation-1/report.pdf)
 
+### Аттестация № 2
+
+| № | Раздел | Что внутри |
+|:-:|---|---|
+| 1 | [Диаграммы взаимодействия](attestation-2/docs/01-interaction.md) | Sequence и Communication: выдача и возврат книги |
+| 2 | [Диаграммы поведения](attestation-2/docs/02-behavior.md) | Activity: возврат книги. State Chart: экземпляр |
+
+Весь отчёт одним файлом: [report.pdf](attestation-2/report.pdf)
+
 ## Диаграмма вариантов использования
 
 ![Диаграмма вариантов использования](attestation-1/diagrams/use-case.png)
@@ -31,13 +42,33 @@
 
 ![Диаграмма классов](attestation-1/diagrams/class.png)
 
+## Диаграмма последовательности
+
+![Диаграмма последовательности](attestation-2/diagrams/sequence-issue.png)
+
+## Диаграмма коммуникации
+
+![Диаграмма коммуникации](attestation-2/diagrams/communication-issue.png)
+
+## Диаграмма деятельности
+
+![Диаграмма деятельности](attestation-2/diagrams/activity-return.png)
+
+## Диаграмма состояний
+
+![Диаграмма состояний](attestation-2/diagrams/state-copy.png)
+
 ## Структура репозитория
 
 ```text
 uml-library/
 ├── README.md
-└── attestation-1/
-    ├── report.pdf        отчёт для сдачи
-    ├── docs/             текстовое описание
-    └── diagrams/         диаграммы в форматах SVG и PNG
+├── attestation-1/        Use Case, Class
+│   ├── report.pdf        отчёт для сдачи
+│   ├── docs/             текстовое описание
+│   └── diagrams/         диаграммы в форматах SVG и PNG
+└── attestation-2/        Sequence, Communication, Activity, State Chart
+    ├── report.pdf
+    ├── docs/
+    └── diagrams/
 ```

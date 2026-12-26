@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1180" width="1800" height="1180" font-family="DejaVu Sans, Arial, sans-serif"><defs>
+<marker id="open" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L12,6 L1,11" fill="none" stroke="#3d4b5c" stroke-width="1.8"/></marker>
+<marker id="tri" markerWidth="20" markerHeight="20" refX="18" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L18,9 L1,17 Z" fill="#fff" stroke="#3d4b5c" stroke-width="1.6"/></marker>
+<marker id="comp" markerWidth="26" markerHeight="16" refX="1" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,7 L12,1 L23,7 L12,13 Z" fill="#3d4b5c" stroke="#3d4b5c"/></marker>
+<marker id="agg" markerWidth="26" markerHeight="16" refX="1" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,7 L12,1 L23,7 L12,13 Z" fill="#fff" stroke="#3d4b5c" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<defs><marker id="full" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L12,6 L1,11 Z" fill="#3d4b5c"/></marker></defs>
+<path d="M90,158 V1150" stroke="#3d4b5c" stroke-width="1.3" stroke-dasharray="7 6"/>
+<path d="M370,123 V1150" stroke="#3d4b5c" stroke-width="1.3" stroke-dasharray="7 6"/>
+<path d="M640,123 V1150" stroke="#3d4b5c" stroke-width="1.3" stroke-dasharray="7 6"/>
+<path d="M930,123 V1150" stroke="#3d4b5c" stroke-width="1.3" stroke-dasharray="7 6"/>
+<path d="M1190,123 V1150" stroke="#3d4b5c" stroke-width="1.3" stroke-dasharray="7 6"/>
+<path d="M1400,123 V1150" stroke="#3d4b5c" stroke-width="1.3" stroke-dasharray="7 6"/>
+<path d="M1625,788 V1150" stroke="#3d4b5c" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="364" y="170" width="12" height="945" fill="#dfe8f3" stroke="#1f3a5f" stroke-width="1.3"/>
+<rect x="634" y="215" width="12" height="135" fill="#dfe8f3" stroke="#1f3a5f" stroke-width="1.3"/>
+<rect x="924" y="560" width="12" height="45" fill="#dfe8f3" stroke="#1f3a5f" stroke-width="1.3"/>
+<rect x="1184" y="715" width="12" height="265" fill="#dfe8f3" stroke="#1f3a5f" stroke-width="1.3"/>
+<rect x="924" y="830" width="12" height="30" fill="#dfe8f3" stroke="#1f3a5f" stroke-width="1.3"/>
+<rect x="1394" y="905" width="12" height="30" fill="#dfe8f3" stroke="#1f3a5f" stroke-width="1.3"/>
+<rect x="640" y="258" width="12" height="16" fill="#dfe8f3" stroke="#1f3a5f" stroke-width="1.3"/>
+<rect x="640" y="303" width="12" height="16" fill="#dfe8f3" stroke="#1f3a5f" stroke-width="1.3"/>
+<rect x="25" y="385" width="1755" height="755" fill="none" stroke="#1f3a5f" stroke-width="1.5"/><path d="M25,385 h52 v14 l-9,10 h-43 Z" fill="#fff" stroke="#1f3a5f" stroke-width="1.5"/>
+<text x="48" y="402" font-size="14" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">alt</text>
+<text x="89" y="402" font-size="13.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">[право = false]</text>
+<path d="M25,460 h1755" stroke="#1f3a5f" stroke-width="1.4" stroke-dasharray="10 6"/>
+<text x="89" y="478" font-size="13.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">[иначе]</text>
+<rect x="45" y="640" width="1710" height="480" fill="none" stroke="#1f3a5f" stroke-width="1.5"/><path d="M45,640 h52 v14 l-9,10 h-43 Z" fill="#fff" stroke="#1f3a5f" stroke-width="1.5"/>
+<text x="68" y="657" font-size="14" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">alt</text>
+<text x="109" y="657" font-size="13.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">[экземпляр доступен или отложен для читателя ч]</text>
+<path d="M45,1040 h1710" stroke="#1f3a5f" stroke-width="1.4" stroke-dasharray="10 6"/>
+<text x="109" y="1058" font-size="13.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">[иначе]</text>
+<rect x="1100" y="870" width="540" height="75" fill="none" stroke="#1f3a5f" stroke-width="1.5"/><path d="M1100,870 h52 v14 l-9,10 h-43 Z" fill="#fff" stroke="#1f3a5f" stroke-width="1.5"/>
+<text x="1123" y="887" font-size="14" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">opt</text>
+<text x="1164" y="887" font-size="13.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">[экземпляр был отложен]</text>
+<polyline points="90,170 364,170" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#full)"/>
+<polyline points="376,215 634,215" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#full)"/>
+<polyline points="646,240 680,240 680,262 652,262" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#full)"/>
+<polyline points="646,285 680,285 680,307 652,307" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#full)"/>
+<polyline points="634,350 376,350" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<polyline points="364,440 90,440" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<polyline points="90,510 364,510" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#full)"/>
+<polyline points="376,560 924,560" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#full)"/>
+<polyline points="924,605 376,605" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<polyline points="376,715 1184,715" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#full)"/>
+<polyline points="1196,765 1525,765" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<polyline points="1184,830 936,830" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#full)"/>
+<polyline points="1196,915 1394,915" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#full)"/>
+<polyline points="1184,980 376,980" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<polyline points="364,1015 90,1015" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<polyline points="364,1100 90,1100" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<text x="227.0" y="162" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1: ввестиНомерБилета(номер)</text>
+<text x="505.0" y="207" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1.1: можетПолучитьКнигу()</text>
+<text x="688" y="255" font-size="13.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1.1.1: активныеВыдачи()</text>
+<text x="688" y="300" font-size="13.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1.1.2: суммаДолга()</text>
+<text x="505.0" y="342" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">право</text>
+<text x="227.0" y="432" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">отказ(причина)</text>
+<text x="227.0" y="502" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">2: ввестиИнвентарныйНомер(номер)</text>
+<text x="388" y="552" font-size="13.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">2.1: доступен()</text>
+<text x="912" y="597" font-size="13.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">свободен</text>
+<text x="388" y="707" font-size="13.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">2.2: выдать(э, ч)</text>
+<text x="1208" y="757" font-size="13.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">2.2.1: «create» (э, ч, срок = 14 дней)</text>
+<text x="1060.0" y="822" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">2.2.2: сменитьСтатус(ВЫДАН)</text>
+<text x="1295.0" y="907" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">2.2.3: выполнить()</text>
+<text x="1172" y="972" font-size="13.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">в</text>
+<text x="227.0" y="1007" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">срок возврата</text>
+<text x="227.0" y="1092" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">отказ(причина)</text>
+<g stroke="#1f3a5f" stroke-width="2.4" fill="none"><circle cx="90" cy="35" r="12" fill="#fff"/><path d="M90,47 V79 M68,59 H112 M90,79 L73,107 M90,79 L107,107"/></g>
+<text x="90" y="128" font-size="15" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">Библиотекарь</text>
+<rect x="262.0" y="77.0" width="216" height="46" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="370" y="105" font-size="14.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">:ФормаОбслуживания</text>
+<path d="M276.0,110 H464.0" stroke="#1b2430" stroke-width="1"/>
+<rect x="545.0" y="77.0" width="190" height="46" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="640" y="105" font-size="14.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">ч : Читатель</text>
+<path d="M559.0,110 H721.0" stroke="#1b2430" stroke-width="1"/>
+<rect x="835.0" y="77.0" width="190" height="46" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="930" y="105" font-size="14.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">э : Экземпляр</text>
+<path d="M849.0,110 H1011.0" stroke="#1b2430" stroke-width="1"/>
+<rect x="1095.0" y="77.0" width="190" height="46" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1190" y="105" font-size="14.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">б : Библиотекарь</text>
+<path d="M1109.0,110 H1271.0" stroke="#1b2430" stroke-width="1"/>
+<rect x="1305.0" y="77.0" width="190" height="46" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1400" y="105" font-size="14.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">бр : Бронь</text>
+<path d="M1319.0,110 H1481.0" stroke="#1b2430" stroke-width="1"/>
+<rect x="1530.0" y="742.0" width="190" height="46" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1625" y="770" font-size="14.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">в : Выдача</text>
+<path d="M1544.0,775 H1706.0" stroke="#1b2430" stroke-width="1"/>
+</svg>
