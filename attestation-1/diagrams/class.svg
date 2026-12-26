@@ -21,14 +21,15 @@
 <text x="50" y="499" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ можетПолучитьКнигу(): Boolean</text>
 <text x="50" y="521" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ суммаДолга(): Decimal</text>
 <text x="50" y="543" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ активныеВыдачи(): Выдача[*]</text>
-<rect x="620" y="360" width="400" height="176" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="620" y="360" width="400" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<rect x="620" y="360" width="400" height="198" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="620" y="360" width="400" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
 <text x="820.0" y="385" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Библиотекарь</text>
 <text x="630" y="419" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– табельныйНомер: String</text>
 <path d="M620,434 H1020" stroke="#1f3a5f" stroke-width="1.4"/>
 <text x="630" y="455" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ зарегистрировать(ч: Читатель): void</text>
 <text x="630" y="477" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ выдать(э: Экземпляр, ч: Читатель): Выдача</text>
 <text x="630" y="499" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ принятьВозврат(в: Выдача): void</text>
-<text x="630" y="521" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ добавитьКнигу(к: Книга): void</text>
+<text x="630" y="521" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ принятьОплату(ш: Штраф): void</text>
+<text x="630" y="543" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ добавитьКнигу(к: Книга): void</text>
 <rect x="1120" y="360" width="360" height="130" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="1120" y="360" width="360" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
 <text x="1300.0" y="385" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Администратор</text>
 <path d="M1120,410 H1480" stroke="#1f3a5f" stroke-width="1.4"/>
@@ -135,8 +136,8 @@
 <text x="398" y="470" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
 <text x="610" y="790" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
 <text x="515" y="640" font-size="13" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">получает</text>
-<polyline points="820,536 820,720" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
-<text x="830" y="556" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<polyline points="820,558 820,720" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<text x="830" y="578" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
 <text x="830" y="711" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
 <text x="810" y="633.0" font-size="13" text-anchor="end" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">регистрирует</text>
 <polyline points="1020,500 1065,500 1065,750 1120,750" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>

@@ -1,25 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 1200" width="1460" height="1200" font-family="DejaVu Sans, Arial, sans-serif"><defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 1295" width="1460" height="1295" font-family="DejaVu Sans, Arial, sans-serif"><defs>
 <marker id="open" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L12,6 L1,11" fill="none" stroke="#3d4b5c" stroke-width="1.8"/></marker>
 <marker id="tri" markerWidth="20" markerHeight="20" refX="18" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L18,9 L1,17 Z" fill="#fff" stroke="#3d4b5c" stroke-width="1.6"/></marker>
 <marker id="comp" markerWidth="26" markerHeight="16" refX="1" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,7 L12,1 L23,7 L12,13 Z" fill="#3d4b5c" stroke="#3d4b5c"/></marker>
 <marker id="agg" markerWidth="26" markerHeight="16" refX="1" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,7 L12,1 L23,7 L12,13 Z" fill="#fff" stroke="#3d4b5c" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
-<rect x="370" y="30" width="800" height="1140" fill="#fafcfe" stroke="#1f3a5f" stroke-width="2"/>
+<rect x="370" y="30" width="800" height="1235" fill="#fafcfe" stroke="#1f3a5f" stroke-width="2"/>
 <text x="770" y="62" font-size="20" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Информационная система библиотеки</text>
 <polyline points="255,205 422,125" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
 <polyline points="255,205 422,220" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
 <polyline points="255,205 422,315" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
 <polyline points="105,440 422,410" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
 <polyline points="105,440 422,505" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
-<polyline points="255,730 422,615" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
-<polyline points="255,730 422,720" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
-<polyline points="255,730 422,825" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
-<polyline points="255,730 422,920" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
-<polyline points="255,1040 422,1015" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
-<polyline points="255,1040 422,1110" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="255,830 422,615" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="255,830 422,720" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="255,830 422,825" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="255,830 422,920" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="255,830 422,1015" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="255,1135 422,1110" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="255,1135 422,1205" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
 <polyline points="1138,870 1296,870" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
 <polyline points="205,270 95,385" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
-<polyline points="200,690 95,515" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
-<polyline points="225,993 225,803" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
+<polyline points="200,790 95,515" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
+<polyline points="225,1088 225,903" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
 <polyline points="692,137 900,306" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
 <text x="790" y="205" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">«include»</text>
 <polyline points="684,598 900,357" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
@@ -33,8 +34,8 @@
 <text x="772" y="780" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">«extend»</text>
 <text x="786" y="800" font-size="12.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430">[книга забронирована]</text>
 <polyline points="862,505 698,505" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
-<polyline points="862,980 694,1007" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
-<polyline points="862,1065 694,1023" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
+<polyline points="862,1075 694,1102" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
+<polyline points="862,1160 694,1118" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
 <ellipse cx="560" cy="125" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
 <text x="560" y="130.0" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Забронировать книгу</text>
 <ellipse cx="560" cy="220" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
@@ -52,15 +53,18 @@
 <ellipse cx="560" cy="720" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
 <text x="560" y="725.0" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Принять возврат</text>
 <ellipse cx="560" cy="825" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
-<text x="560" y="820.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Зарегистрировать</text>
-<text x="560" y="839.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">читателя</text>
+<text x="560" y="820.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Принять оплату</text>
+<text x="560" y="839.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">штрафа</text>
 <ellipse cx="560" cy="920" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
-<text x="560" y="925.0" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Вести каталог</text>
+<text x="560" y="915.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Зарегистрировать</text>
+<text x="560" y="934.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">читателя</text>
 <ellipse cx="560" cy="1015" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
-<text x="560" y="1020.0" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Сформировать отчёт</text>
+<text x="560" y="1020" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Вести каталог</text>
 <ellipse cx="560" cy="1110" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
-<text x="560" y="1105.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Управлять</text>
-<text x="560" y="1124.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">сотрудниками</text>
+<text x="560" y="1115" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Сформировать отчёт</text>
+<ellipse cx="560" cy="1205" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="560" y="1200.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Управлять</text>
+<text x="560" y="1219.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">сотрудниками</text>
 <ellipse cx="1000" cy="330" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
 <text x="1000" y="325.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Проверить доступность</text>
 <text x="1000" y="344.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">экземпляра</text>
@@ -74,20 +78,20 @@
 <text x="1000" y="725.0" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Начислить штраф</text>
 <ellipse cx="1000" cy="870" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
 <text x="1000" y="875.0" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Уведомить читателя</text>
-<ellipse cx="1000" cy="980" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
-<text x="1000" y="975.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Сформировать отчёт</text>
-<text x="1000" y="994.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">о фонде</text>
-<ellipse cx="1000" cy="1070" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
-<text x="1000" y="1065.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Сформировать отчёт</text>
-<text x="1000" y="1084.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">о должниках</text>
+<ellipse cx="1000" cy="1075" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1000" y="1070.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Сформировать отчёт</text>
+<text x="1000" y="1089.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">о фонде</text>
+<ellipse cx="1000" cy="1165" rx="138" ry="36" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1000" y="1160.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Сформировать отчёт</text>
+<text x="1000" y="1179.5" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">о должниках</text>
 <g stroke="#1f3a5f" stroke-width="2.4" fill="none"><circle cx="225" cy="175" r="12" fill="#fff"/><path d="M225,187 V219 M203,199 H247 M225,219 L208,247 M225,219 L242,247"/></g>
 <text x="225" y="268" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">Читатель</text>
 <g stroke="#1f3a5f" stroke-width="2.4" fill="none"><circle cx="75" cy="410" r="12" fill="#fff"/><path d="M75,422 V454 M53,434 H97 M75,454 L58,482 M75,454 L92,482"/></g>
 <text x="75" y="503" font-size="16" text-anchor="middle" font-weight="bold" font-style="italic" fill="#1b2430">Пользователь</text>
-<g stroke="#1f3a5f" stroke-width="2.4" fill="none"><circle cx="225" cy="700" r="12" fill="#fff"/><path d="M225,712 V744 M203,724 H247 M225,744 L208,772 M225,744 L242,772"/></g>
-<text x="225" y="793" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">Библиотекарь</text>
-<g stroke="#1f3a5f" stroke-width="2.4" fill="none"><circle cx="225" cy="1010" r="12" fill="#fff"/><path d="M225,1022 V1054 M203,1034 H247 M225,1054 L208,1082 M225,1054 L242,1082"/></g>
-<text x="225" y="1103" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">Администратор</text>
+<g stroke="#1f3a5f" stroke-width="2.4" fill="none"><circle cx="225" cy="800" r="12" fill="#fff"/><path d="M225,812 V844 M203,824 H247 M225,844 L208,872 M225,844 L242,872"/></g>
+<text x="225" y="893" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">Библиотекарь</text>
+<g stroke="#1f3a5f" stroke-width="2.4" fill="none"><circle cx="225" cy="1105" r="12" fill="#fff"/><path d="M225,1117 V1149 M203,1129 H247 M225,1149 L208,1177 M225,1149 L242,1177"/></g>
+<text x="225" y="1198" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">Администратор</text>
 <g stroke="#1f3a5f" stroke-width="2.4" fill="none"><circle cx="1330" cy="840" r="12" fill="#fff"/><path d="M1330,852 V884 M1308,864 H1352 M1330,884 L1313,912 M1330,884 L1347,912"/></g>
 <text x="1330" y="933" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1b2430">Почтовый сервис</text>
 </svg>
