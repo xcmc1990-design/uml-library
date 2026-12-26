@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1840 1500" width="1840" height="1500" font-family="DejaVu Sans, Arial, sans-serif"><defs>
+<marker id="open" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L12,6 L1,11" fill="none" stroke="#3d4b5c" stroke-width="1.8"/></marker>
+<marker id="tri" markerWidth="20" markerHeight="20" refX="18" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L18,9 L1,17 Z" fill="#fff" stroke="#3d4b5c" stroke-width="1.6"/></marker>
+<marker id="comp" markerWidth="26" markerHeight="16" refX="1" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,7 L12,1 L23,7 L12,13 Z" fill="#3d4b5c" stroke="#3d4b5c"/></marker>
+<marker id="agg" markerWidth="26" markerHeight="16" refX="1" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,7 L12,1 L23,7 L12,13 Z" fill="#fff" stroke="#3d4b5c" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<rect x="330" y="30" width="330" height="198" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="330" y="30" width="330" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="495.0" y="55" font-size="17" text-anchor="middle" font-weight="bold" font-style="italic" fill="#1f3a5f">Пользователь</text>
+<text x="340" y="89" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430"># id: Integer</text>
+<text x="340" y="111" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430"># фио: String</text>
+<text x="340" y="133" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430"># email: String</text>
+<text x="340" y="155" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– хэшПароля: String</text>
+<path d="M330,170 H660" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="340" y="191" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ войти(пароль: String): Boolean</text>
+<text x="340" y="213" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ выйти(): void</text>
+<rect x="40" y="360" width="350" height="198" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="40" y="360" width="350" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="215.0" y="385" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Читатель</text>
+<text x="50" y="419" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– номерБилета: String</text>
+<text x="50" y="441" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– датаРегистрации: Date</text>
+<path d="M40,456 H390" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="50" y="477" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ забронировать(к: Книга): Бронь</text>
+<text x="50" y="499" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ можетПолучитьКнигу(): Boolean</text>
+<text x="50" y="521" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ суммаДолга(): Decimal</text>
+<text x="50" y="543" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ активныеВыдачи(): Выдача[*]</text>
+<rect x="620" y="360" width="400" height="176" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="620" y="360" width="400" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="820.0" y="385" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Библиотекарь</text>
+<text x="630" y="419" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– табельныйНомер: String</text>
+<path d="M620,434 H1020" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="630" y="455" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ зарегистрировать(ч: Читатель): void</text>
+<text x="630" y="477" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ выдать(э: Экземпляр, ч: Читатель): Выдача</text>
+<text x="630" y="499" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ принятьВозврат(в: Выдача): void</text>
+<text x="630" y="521" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ добавитьКнигу(к: Книга): void</text>
+<rect x="1120" y="360" width="360" height="130" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="1120" y="360" width="360" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1300.0" y="385" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Администратор</text>
+<path d="M1120,410 H1480" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="1130" y="431" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ добавитьСотрудника(б: Библиотекарь)</text>
+<text x="1130" y="453" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ уволитьСотрудника(б: Библиотекарь)</text>
+<text x="1130" y="475" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ сформироватьОтчёт(т: ТипОтчёта): Отчёт</text>
+<rect x="1560" y="360" width="240" height="132" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="1560" y="360" width="240" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1680.0" y="385" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Отчёт</text>
+<text x="1570" y="419" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– тип: ТипОтчёта</text>
+<text x="1570" y="441" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– датаСоздания: Date</text>
+<path d="M1560,456 H1800" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="1570" y="477" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ экспортPDF(): File</text>
+<rect x="40" y="720" width="300" height="176" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="40" y="720" width="300" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="190.0" y="745" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Бронь</text>
+<text x="50" y="779" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– датаСоздания: Date</text>
+<text x="50" y="801" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– действуетДо: Date [0..1]</text>
+<text x="50" y="823" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– статус: СтатусБрони</text>
+<path d="M40,838 H340" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="50" y="859" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ отменить(): void</text>
+<text x="50" y="881" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ истекла(): Boolean</text>
+<rect x="650" y="720" width="340" height="220" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="650" y="720" width="340" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="820.0" y="745" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Выдача</text>
+<text x="660" y="779" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– датаВыдачи: Date</text>
+<text x="660" y="801" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– срокВозврата: Date</text>
+<text x="660" y="823" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– датаВозврата: Date [0..1]</text>
+<text x="660" y="845" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– числоПродлений: Integer = 0</text>
+<path d="M650,860 H990" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="660" y="881" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ продлить(дней: Integer): Boolean</text>
+<text x="660" y="903" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ закрыть(): void</text>
+<text x="660" y="925" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ днейПросрочки(): Integer</text>
+<rect x="1120" y="690" width="330" height="102" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="1120" y="690" width="330" height="54" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1285.0" y="710" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">«interface»</text>
+<text x="1285.0" y="731" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Уведомитель</text>
+<path d="M1120,756 H1450" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="1130" y="777" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ отправить(кому: String, текст: String)</text>
+<rect x="1540" y="690" width="270" height="110" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="1540" y="690" width="270" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1675.0" y="715" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">ПочтовыйУведомитель</text>
+<text x="1550" y="749" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– smtpСервер: String</text>
+<path d="M1540,764 H1810" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="1550" y="785" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ отправить(кому, текст)</text>
+<rect x="1120" y="1090" width="300" height="154" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="1120" y="1090" width="300" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1270.0" y="1115" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Штраф</text>
+<text x="1130" y="1149" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– сумма: Decimal</text>
+<text x="1130" y="1171" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– оплачен: Boolean = false</text>
+<path d="M1120,1186 H1420" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="1130" y="1207" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ рассчитать(дней: Integer): Decimal</text>
+<text x="1130" y="1229" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ оплатить(): void</text>
+<rect x="40" y="1050" width="340" height="154" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="40" y="1050" width="340" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="210.0" y="1075" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Книга</text>
+<text x="50" y="1109" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– isbn: String</text>
+<text x="50" y="1131" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– название: String</text>
+<text x="50" y="1153" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– годИздания: Integer</text>
+<path d="M40,1168 H380" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="50" y="1189" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ свободныеЭкземпляры(): Экземпляр[*]</text>
+<rect x="650" y="1090" width="340" height="154" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="650" y="1090" width="340" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="820.0" y="1115" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Экземпляр</text>
+<text x="660" y="1149" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– инвентарныйНомер: String</text>
+<text x="660" y="1171" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– статус: СтатусЭкземпляра</text>
+<path d="M650,1186 H990" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="660" y="1207" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ доступен(): Boolean</text>
+<text x="660" y="1229" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ сменитьСтатус(с: СтатусЭкземпляра)</text>
+<rect x="40" y="1360" width="200" height="88" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="40" y="1360" width="200" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="140.0" y="1385" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Автор</text>
+<text x="50" y="1419" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– фио: String</text>
+<path d="M40,1434 H240" stroke="#1f3a5f" stroke-width="1.4"/>
+<rect x="260" y="1360" width="200" height="88" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="260" y="1360" width="200" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="360.0" y="1385" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Жанр</text>
+<text x="270" y="1419" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">– название: String</text>
+<path d="M260,1434 H460" stroke="#1f3a5f" stroke-width="1.4"/>
+<rect x="560" y="1340" width="390" height="108" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="560" y="1340" width="390" height="38" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="755.0" y="1365" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">Каталог</text>
+<path d="M560,1390 H950" stroke="#1f3a5f" stroke-width="1.4"/>
+<text x="570" y="1411" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ найти(строка: String): Книга[*]</text>
+<text x="570" y="1433" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">+ найтиПоФильтрам(а: Автор, ж: Жанр): Книга[*]</text>
+<rect x="1560" y="900" width="220" height="156" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="1560" y="900" width="220" height="54" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1670.0" y="920" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">«enumeration»</text>
+<text x="1670.0" y="941" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">СтатусЭкземпляра</text>
+<text x="1570" y="975" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">ДОСТУПЕН</text>
+<text x="1570" y="997" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">ОТЛОЖЕН</text>
+<text x="1570" y="1019" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">ВЫДАН</text>
+<text x="1570" y="1041" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">СПИСАН</text>
+<rect x="1560" y="1090" width="220" height="156" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="1560" y="1090" width="220" height="54" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1670.0" y="1110" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">«enumeration»</text>
+<text x="1670.0" y="1131" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">СтатусБрони</text>
+<text x="1570" y="1165" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">В_ОЧЕРЕДИ</text>
+<text x="1570" y="1187" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">ОТЛОЖЕНА</text>
+<text x="1570" y="1209" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">ВЫПОЛНЕНА</text>
+<text x="1570" y="1231" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">ОТМЕНЕНА</text>
+<rect x="1560" y="1280" width="220" height="112" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/><rect x="1560" y="1280" width="220" height="54" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1670.0" y="1300" font-size="13" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">«enumeration»</text>
+<text x="1670.0" y="1321" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1f3a5f">ТипОтчёта</text>
+<text x="1570" y="1355" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">ФОНД</text>
+<text x="1570" y="1377" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1b2430">ДОЛЖНИКИ</text>
+<polyline points="215,360 215,305 495,305 495,228" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
+<polyline points="820,360 820,305 495,305" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="1120,430 1020,430" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-end="url(#tri)"/>
+<polyline points="1480,430 1560,430" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<text x="1518" y="420" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">«create»</text>
+<polyline points="190,558 190,720" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<text x="200" y="578" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="200" y="711" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+<text x="180" y="644.0" font-size="13" text-anchor="end" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">оформляет</text>
+<polyline points="390,480 505,480 505,800 650,800" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<text x="398" y="470" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="610" y="790" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+<text x="515" y="640" font-size="13" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">получает</text>
+<polyline points="820,536 820,720" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<text x="830" y="556" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="830" y="711" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+<text x="810" y="633.0" font-size="13" text-anchor="end" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">регистрирует</text>
+<polyline points="1020,500 1065,500 1065,750 1120,750" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#open)"/>
+<text x="1075" y="640" font-size="13" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">«use»</text>
+<polyline points="1540,750 1450,750" fill="none" stroke="#3d4b5c" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#tri)"/>
+<polyline points="990,850 1065,850 1065,1160 1120,1160" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-start="url(#comp)"/>
+<text x="1020" y="840" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="1080" y="1185" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..1</text>
+<text x="1075" y="1010" font-size="13" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">влечёт</text>
+<polyline points="820,940 820,1090" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<text x="830" y="960" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+<text x="830" y="1080" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="810" y="1020.0" font-size="13" text-anchor="end" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">фиксирует</text>
+<polyline points="190,896 190,1050" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<text x="200" y="916" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+<text x="200" y="1042" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="180" y="978.0" font-size="13" text-anchor="end" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">на книгу</text>
+<polyline points="340,810 450,810 450,1125 650,1125" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<text x="348" y="800" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+<text x="606" y="1115" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..1</text>
+<text x="460" y="990" font-size="13" text-anchor="start" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">откладывает</text>
+<polyline points="380,1190 650,1190" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-start="url(#comp)"/>
+<text x="410" y="1180" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="610" y="1180" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+<text x="515" y="1212" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">представлена</text>
+<polyline points="140,1204 140,1360" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<text x="150" y="1224" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+<text x="150" y="1351" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1..*</text>
+<polyline points="290,1204 290,1360" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<text x="300" y="1224" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+<text x="300" y="1351" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<polyline points="600,1340 600,1270 365,1270 365,1204" fill="none" stroke="#3d4b5c" stroke-width="1.8" marker-start="url(#agg)"/>
+<text x="612" y="1310" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="375" y="1224" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#1b2430" stroke="#fff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">0..*</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 420" width="1300" height="420" font-family="DejaVu Sans, Arial, sans-serif"><defs>
+<marker id="open" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L12,6 L1,11" fill="none" stroke="#3d4b5c" stroke-width="1.8"/></marker>
+<marker id="tri" markerWidth="20" markerHeight="20" refX="18" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L18,9 L1,17 Z" fill="#fff" stroke="#3d4b5c" stroke-width="1.6"/></marker>
+<marker id="comp" markerWidth="26" markerHeight="16" refX="1" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,7 L12,1 L23,7 L12,13 Z" fill="#3d4b5c" stroke="#3d4b5c"/></marker>
+<marker id="agg" markerWidth="26" markerHeight="16" refX="1" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,7 L12,1 L23,7 L12,13 Z" fill="#fff" stroke="#3d4b5c" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<polyline points="650,100 650,155" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="170,155 1130,155" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="170,155 170,190" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="490,155 490,190" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="810,155 810,190" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="1130,155 1130,190" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<polyline points="490,260 490,310" fill="none" stroke="#3d4b5c" stroke-width="1.8"/>
+<rect x="510" y="30" width="280" height="70" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="650.0" y="71.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Директор библиотеки</text>
+<rect x="30" y="190" width="280" height="70" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="170.0" y="221.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Отдел комплектования</text>
+<text x="170.0" y="241.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">и каталогизации</text>
+<rect x="350" y="190" width="280" height="70" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="490.0" y="221.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Отдел обслуживания</text>
+<text x="490.0" y="241.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">читателей</text>
+<rect x="670" y="190" width="280" height="70" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="810.0" y="221.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Отдел информационных</text>
+<text x="810.0" y="241.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">технологий</text>
+<rect x="990" y="190" width="280" height="70" rx="4" fill="#f3f3f3" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="1130.0" y="221.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Бухгалтерия</text>
+<text x="1130.0" y="241.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">(вне границ проекта)</text>
+<rect x="330" y="310" width="320" height="70" rx="4" fill="#fff" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="490.0" y="351.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1b2430">Абонемент и читальный зал</text>
+</svg>
